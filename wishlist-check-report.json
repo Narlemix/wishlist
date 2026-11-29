@@ -1,98 +1,100 @@
 {
-  "date": "2026-11-28",
+  "date": "2026-11-29",
   "browser": "Codex in-app browser",
-  "attempted": 17,
-  "confirmedCards": 16,
-  "confirmedPrices": 15,
-  "priceChanges": [
+  "attempted": 0,
+  "confirmedCards": 0,
+  "confirmedPrices": 0,
+  "priceChanges": [],
+  "initialPrices": [],
+  "availabilityChanges": [],
+  "unavailable": [],
+  "unverified": [
     {
       "id": "wmurni79h1r19",
       "title": "Электрическая отвертка Xiaomi аккумуляторная 24в1 Electric Screwdriver набор для точных работ в кейсе",
-      "from": 3053,
-      "to": 3015
+      "reason": "Встроенный браузер Codex недоступен в фоновом запуске."
     },
     {
       "id": "wmurnitshzs9h",
       "title": "Сумка дорожная коричневая, сумка спортивная через плечо для тренировок",
-      "from": 3157,
-      "to": 3208
+      "reason": "Встроенный браузер Codex недоступен в фоновом запуске."
     },
     {
       "id": "wmurnjhn0xyyl",
       "title": "Галстук ld",
-      "from": 711,
-      "to": 679
+      "reason": "Встроенный браузер Codex недоступен в фоновом запуске."
+    },
+    {
+      "id": "wmusw44qvsxbi",
+      "title": "PlayStation 5 DualSense Midnight Black Беспроводной геймпад",
+      "reason": "Встроенный браузер Codex недоступен в фоновом запуске."
     },
     {
       "id": "wmusw4irpc1fx",
       "title": "Электрогитара Enya Inspire Умная Enya Inspire (С китайской версией приложения)",
-      "from": 31079,
-      "to": 28778
+      "reason": "Встроенный браузер Codex недоступен в фоновом запуске."
     },
     {
       "id": "wmusw64bdyblq",
       "title": "Лобзик 650Вт - ход-23мм Makita JV0600K",
-      "from": 16512,
-      "to": 16138
+      "reason": "Встроенный браузер Codex недоступен в фоновом запуске."
     },
     {
       "id": "wmusw73azt0dx",
       "title": "Дисковая циркулярная пила ф165х20мм - 1050Вт Makita HS6601",
-      "from": 14105,
-      "to": 13922
+      "reason": "Встроенный браузер Codex недоступен в фоновом запуске."
     },
     {
       "id": "wmusw8mni7o7z",
       "title": "Электрическая отвёртка Xiaomi Duka ATuMan E3 95в1 с набором бит для точных работ",
-      "from": 3434,
-      "to": 3382
+      "reason": "Встроенный браузер Codex недоступен в фоновом запуске."
     },
     {
       "id": "wmuswca7ub6io",
       "title": "Лазерный уровень строительный профессиональный 360 градусов 4D 16 линий, зеленый луч, нивелир профессиональный, АКБ со штативом и пультом уп",
-      "from": 6446,
-      "to": 6437
+      "reason": "Встроенный браузер Codex недоступен в фоновом запуске."
+    },
+    {
+      "id": "wmusx4k3hwo0n",
+      "title": "Электронная ударная установка ON Music Rock Debut, черная",
+      "reason": "Встроенный браузер Codex недоступен в фоновом запуске."
+    },
+    {
+      "id": "wmusxccliu4py",
+      "title": "Ледогенератор 12 кг/сут с внутренней подсветкой, Tuvio TIM01B, серый, Яндекс Фабрика",
+      "reason": "Встроенный браузер Codex недоступен в фоновом запуске."
     },
     {
       "id": "wmv0mqkgci0o1",
       "title": "Яндекс Станция Миди с Алисой Умная колонка, с Zigbee, серый (YNDX-00054GRY)",
-      "from": 14831,
-      "to": 14346
+      "reason": "Встроенный браузер Codex недоступен в фоновом запуске."
     },
     {
       "id": "wmv0mwu68mo9u",
       "title": "Набор оснастки Makita B-68432 (102пред.) для шуруповертов/дрелей",
-      "from": 4056,
-      "to": 4007
+      "reason": "Встроенный браузер Codex недоступен в фоновом запуске."
+    },
+    {
+      "id": "wmv0n66664qnu",
+      "title": "Xiaomi 23.8\" Монитор Xiaomi G24Q 2026 (P24QEA-RG) Fast-IPS, QHD, 180Гц, 1 мс, DisplayHDR 400, 10 бит, 1,07 млрд цветов, FreeSync, TÜV Rheinl",
+      "reason": "Встроенный браузер Codex недоступен в фоновом запуске."
     },
     {
       "id": "wmv0nh90iwqnq",
       "title": "Кронштейн для двух мониторов KronTech 17\"-32\" дюймов настольный OZT97-C024E",
-      "from": 3663,
-      "to": 3557
+      "reason": "Встроенный браузер Codex недоступен в фоновом запуске."
+    },
+    {
+      "id": "wmv0p5jzp6ayo",
+      "title": "Xiaomi Mijia Smart Evaporative Humidifier Pro EU Увлажнитель воздуха для дома, напольный, белый",
+      "reason": "Встроенный браузер Codex недоступен в фоновом запуске."
     },
     {
       "id": "wmwt7at1b8ned",
       "title": "Xiaomi Игровое компьютерное кресло, Черный U200",
-      "from": 25653,
-      "to": 25677
+      "reason": "Встроенный браузер Codex недоступен в фоновом запуске."
     }
   ],
-  "initialPrices": [],
-  "availabilityChanges": [],
-  "unavailable": [
-    {
-      "id": "wmusx4k3hwo0n",
-      "title": "Электронная ударная установка ON Music Rock Debut, черная",
-      "reason": "На карточке указано «Этот товар закончился»."
-    }
-  ],
-  "unverified": [
-    {
-      "id": "wmv0n66664qnu",
-      "title": "Xiaomi 23.8\" Монитор Xiaomi G24Q 2026 (P24QEA-RG) Fast-IPS, QHD, 180Гц, 1 мс, DisplayHDR 400, 10 бит, 1,07 млрд цветов, FreeSync, TÜV Rheinl",
-      "reason": "Короткая ссылка ведёт на поиск Ozon. Исходное предложение отмечено «Товар закончился», отдельная карточка не открылась."
-    }
-  ],
-  "region": "Воронеж"
+  "status": "browser_unavailable",
+  "reason": "Встроенный браузер Codex недоступен в фоновом запуске."
 }
